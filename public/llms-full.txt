@@ -2,13 +2,13 @@
 
 A single-page gossip website focused on entertainment and celebrity news content. The site has a tabloid-style, attention-grabbing vibe centered around rumors, trending stories, and pop culture buzz.
 
-Source: https://stoli-bidor-8a4a6a25.zappy5.app
+Source: https://example.com
 
 ---
 
 ## הפודקאסט הכי חם עם כל הרכילות — Stoli bidor
 
-URL: https://stoli-bidor-8a4a6a25.zappy5.app
+URL: https://example.com
 Description: צוללים לעולם הרכילות והבידור עם הפודקאסט שמדבר על הכל — מחדשות סלבריטאים ישראלים ועד גוסיפ על משפיענים שאסור לפספס. היכנסו עכשיו ותישארו בעניינים!
 
 הפודקאסט הכי חם עם כל הרכילות — Stoli bidor
@@ -571,7 +571,7 @@ Description: צוללים לעולם הרכילות והבידור עם הפוד
 
 ## מדיניות פרטיות
 
-URL: https://stoli-bidor-8a4a6a25.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -835,7 +835,7 @@ Stoli bidor ("החברה", "אנו", "שלנו") מחויבת להגן על פר
 
 ## הצהרת נגישות
 
-URL: https://stoli-bidor-8a4a6a25.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -1108,7 +1108,7 @@ Stoli bidor מחויבת להנגיש את השירותים לכלל הציבו�
 
 ## תנאי שימוש
 
-URL: https://stoli-bidor-8a4a6a25.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -1400,7 +1400,7 @@ Stoli bidor מספקת Entertainment & Gossip Media דרך האתר. השירו�
 
 ## תודה רבה | Stoli bidor
 
-URL: https://stoli-bidor-8a4a6a25.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: Stoli bidor - תודה רבה | Stoli bidor
 
 תודה רבה | Stoli bidor
