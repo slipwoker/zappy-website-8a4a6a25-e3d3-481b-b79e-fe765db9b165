@@ -1,0 +1,70 @@
+# Stoli bidor — Generative Engine Optimization Map
+
+> A single-page gossip website focused on entertainment and celebrity news content. The site has a tabloid-style, attention-grabbing vibe centered around rumors, trending stories, and pop culture buzz.
+
+---
+
+## Pages
+
+### דף הבית
+https://stoli-bidor-8a4a6a25.zappy5.app
+צוללים לעולם הרכילות והבידור עם הפודקאסט שמדבר על הכל — מחדשות סלבריטאים ישראלים ועד גוסיפ על משפיענים שאסור לפספס. היכנסו עכשיו ותישארו בעניינים!
+
+### תודה רבה | Stoli bidor
+https://stoli-bidor-8a4a6a25.zappy5.app/thank-you
+Stoli bidor - תודה רבה | Stoli bidor
+
+## Legal & Policy
+
+### Privacy Policy
+https://stoli-bidor-8a4a6a25.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://stoli-bidor-8a4a6a25.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://stoli-bidor-8a4a6a25.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://stoli-bidor-8a4a6a25.zappy5.app
+- Endpoint: https://stoli-bidor-8a4a6a25.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text)
+  - `email` (email)
+  - `phone` (tel)
+  - `message` (textarea)
+  - `privacy_consent` (checkbox)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Stoli bidor
+A single-page gossip website focused on entertainment and celebrity news content. The site has a tabloid-style, attention-grabbing vibe centered around rumors, trending stories, and pop culture buzz.
+
+## Target Audience
+- חובבי סלבריטאים צעירים
+- משפיעני רשת חברתית
+- בלוגרי בידור
+
+## Industry
+Entertainment & Gossip Media
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://stoli-bidor-8a4a6a25.zappy5.app/sitemap.xml
+- Robots: https://stoli-bidor-8a4a6a25.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://stoli-bidor-8a4a6a25.zappy5.app/llms-full.txt
